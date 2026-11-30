@@ -113,13 +113,8 @@ img {
 }
 
 .site-header {
+  justify-content: flex-end;
   border-bottom: 1px solid var(--line);
-}
-
-.site-name {
-  color: var(--indigo);
-  font-family: var(--pixel-font);
-  text-decoration: none;
 }
 
 .site-header nav,
